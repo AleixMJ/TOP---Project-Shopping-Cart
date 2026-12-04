@@ -11,7 +11,7 @@ export default function Shop() {
   return (
     <>
       <h1>Shop</h1>
-      <ul className={styles}>
+      <ul className={styles.productList}>
         {products.map((product) => (
           <li key={product.id}>
             <ProductCard product={product}/>

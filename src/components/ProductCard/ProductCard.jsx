@@ -7,8 +7,8 @@ export default function ProductCard({ product }) {
         <article className={styles.card}>
             <h2>{title}</h2>
             <div>
-                <img src={image} alt={title} />
-                {description}
+                <img className={styles.image} src={image} alt={title}/>
+                <p className={styles.description}>{description}</p>
             </div>
             <div> 
                 <p>Price: {price}  Stars: {rating.rate}</p>       

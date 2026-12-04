@@ -3,9 +3,9 @@ import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import './index.css'
 import App from './App.jsx'
-import Home from "./pages/Home.jsx";
-import Shop from "./pages/Shop.jsx";
-import Cart from "./pages/Cart.jsx";
+import Home from "./pages/Home/Home.jsx";
+import Shop from "./pages//Shop/Shop.jsx";
+import Cart from "./pages/Cart/Cart.jsx";
 
 const router = createBrowserRouter([
   {

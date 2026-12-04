@@ -1,4 +1,5 @@
 import useProducts from "../hooks/useProducts.js";
+import ProductCard from "../components/ProductCard/ProductCard.jsx";
 
 export default function Shop() {
   const { products, loading, error } = useProducts();
@@ -11,7 +12,9 @@ export default function Shop() {
       <h1>Shop</h1>
       <ul>
         {products.map((product) => (
-          <li key={product.id}>{product.title}</li>
+          <li key={product.id}>
+            <ProductCard product={product}/>
+          </li>
         ))}
       </ul>
     </>

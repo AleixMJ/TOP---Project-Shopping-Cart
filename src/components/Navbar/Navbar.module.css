@@ -1,0 +1,15 @@
+.nav {
+    display: flex;
+    gap: 10px;
+}
+
+.link {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.active {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+}

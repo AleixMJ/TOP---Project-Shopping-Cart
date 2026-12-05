@@ -21,4 +21,20 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  min-height: 3lh;
+  font-size: 0.9rem;
+}
+
+.title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2lh;
+  font-size: 1.1rem;
+}
+
+.price {
+  font-weight: 600;
+  color: var(--text-h)
 }

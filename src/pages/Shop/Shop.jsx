@@ -1,8 +1,10 @@
 import useProducts from "../../hooks/useProducts.js";
 import ProductCard from "../../components/ProductCard/ProductCard.jsx";
 import styles from "./Shop.module.css";
+import { useOutletContext } from "react-router-dom";
 
 export default function Shop() {
+  const { addItem } = useOutletContext();
   const { products, loading, error } = useProducts();
 
   if (loading) return <p>Loading products...</p>;
@@ -14,7 +16,7 @@ export default function Shop() {
       <ul className={styles.productList}>
         {products.map((product) => (
           <li key={product.id}>
-            <ProductCard product={product}/>
+            <ProductCard product={product} addItem={addItem} />
           </li>
         ))}
       </ul>
